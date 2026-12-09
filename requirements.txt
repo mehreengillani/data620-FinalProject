@@ -1,0 +1,9 @@
+streamlit>=1.40
+pandas
+numpy
+networkx>=3.2
+scikit-learn
+scipy
+statsmodels
+plotly
+vaderSentiment
